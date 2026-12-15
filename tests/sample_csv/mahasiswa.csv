@@ -1,0 +1,6 @@
+nim,nama,prodi_kode,angkatan
+M1001,Contoh Satu,TI,2025
+M1002,Contoh Dua,TI,2025
+M0001,Duplikat NIM,TI,2025
+M1003,Prodi Salah,XX,2025
+M1004,Angkatan Salah,TI,abcd
